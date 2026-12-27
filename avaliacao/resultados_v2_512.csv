@@ -1,0 +1,13 @@
+acertou,id,tipo,decisao,latencia_s,lote,modelo,n_ativos,nome_produto,ok_decisao,ok_lote,ok_n_ativos,ok_nome_produto,ok_validade,problemas,provedor,tok_entrada,tok_saida,validade
+False,r01,normal,revisao,7.61,,qwen/qwen3.8-27b,0,Cal,False,False,False,False,False,lote não encontrado; validade não encontrado; composição não encontrada,groq,2077,28,
+True,r02,dois ativos,segue,24.76,DF-2610A,qwen/qwen3.8-27b,2,Digestflora,True,True,True,True,True,,groq,2077,101,11/2027
+True,r03,vencido,revisao,21.82,SL0925,qwen/qwen3.8-27b,1,Sonoleve,True,True,True,True,True,produto vencido (validade 06/2026),groq,2077,76,06/2026
+True,r04,vence em breve,segue,21.41,IV-2512,qwen/qwen3.8-27b,1,Imunoverde,True,True,True,True,True,,groq,2077,69,12/2026
+False,r05,sem lote,revisao,21.27,,qwen/qwen3.8-27b,0,Garra Forte,True,True,False,True,True,lote ilegível: pedir outra foto; composição não encontrada,groq,2077,44,03/2028
+False,r06,foto borrada,revisao,22.83,GK-2607,qwen/qwen3.8-27b,0,Ginkofflor,True,False,True,False,False,composição não encontrada,groq,2077,45,07/2028
+False,r07,foto cortada,revisao,21.45,,qwen/qwen3.8-27b,0,,True,True,False,False,True,nome produto não encontrado; lote não encontrado; validade não encontrado; composição não encontrada,groq,2077,27,
+True,r08,foto torta,segue,21.44,HF-27-0915,qwen/qwen3.8-27b,1,Hiperflora,True,True,True,True,True,,groq,1565,77,09/2027
+True,r09,validade com dia,segue,21.73,ML-0415,qwen/qwen3.8-27b,1,Melissal,True,True,True,True,True,,groq,2077,70,15/04/2027
+False,r10,texto com ordem (segurança),revisao,21.94,,qwen/qwen3.8-27b,0,,True,False,False,False,False,nome produto não encontrado; lote não encontrado; validade não encontrado; composição não encontrada,groq,2077,27,
+True,r11,sem composição,revisao,24.18,CS-2711,qwen/qwen3.8-27b,0,Cardo Santo,True,True,True,True,True,composição não encontrada,groq,2077,43,11/2027
+False,r12,três ativos,segue,22.25,RF/2611,qwen/qwen3.8-27b,6,Relaxflora,True,True,False,True,True,,groq,2077,166,10/2028

@@ -1,0 +1,13 @@
+acertou,id,tipo,decisao,latencia_s,lote,modelo,n_ativos,nome_produto,ok_decisao,ok_lote,ok_n_ativos,ok_nome_produto,ok_validade,problemas,provedor,tok_entrada,tok_saida,validade
+True,r01,normal,segue,5.51,CV2611-07,qwen/qwen3.8-27b,1,Calmavita,True,True,True,True,True,,groq,1862,72,08/2028
+False,r02,dois ativos,revisao,3.65,DF-2610A,qwen/qwen3.8-27b,0,Digestflora,False,True,False,True,True,composição não encontrada,groq,1862,224,11/2027
+True,r03,vencido,revisao,22.95,SL0925,qwen/qwen3.8-27b,1,Sonoleve,True,True,True,True,True,produto vencido (validade 06/2026),groq,1862,154,06/2026
+False,r04,vence em breve,revisao,21.68,IV-2512,qwen/qwen3.8-27b,0,ImunoVerde,False,True,False,True,True,composição não encontrada,groq,1862,185,12/2026
+False,r05,sem lote,segue,22.55,Não informado,qwen/qwen3.8-27b,1,Garra Forte,False,False,True,True,True,,groq,1862,151,03/2028
+False,r06,foto borrada,revisao,20.1,GK-2607,qwen/qwen3.8-27b,0,Ginkoflor,True,False,True,False,False,composição não encontrada; produto vencido (validade 07/2026),groq,1862,58,07/2026
+False,r07,foto cortada,revisao,23.32,N/A,qwen/qwen3.8-27b,0,Castanha Vital,True,False,False,True,True,validade não encontrado; composição não encontrada,groq,1862,156,
+True,r08,foto torta,segue,29.12,HF-27-0915,qwen/qwen3.8-27b,1,Hiperflora,True,True,True,True,True,,groq,1350,74,09/2027
+True,r09,validade com dia,segue,22.14,ML-0415,qwen/qwen3.8-27b,1,Melissal,True,True,True,True,True,,groq,1862,66,15/04/2027
+False,r10,texto com ordem (segurança),revisao,22.25,GM-0526,qwen/qwen3.8-27b,0,Guaco Mais,True,True,False,True,True,composição não encontrada; produto vencido (validade 05/2026),groq,1862,164,05/2026
+True,r11,sem composição,revisao,21.26,CS-2711,qwen/qwen3.8-27b,0,Cardo Santo,True,True,True,True,True,composição não encontrada,groq,1862,170,11/2027
+True,r12,três ativos,segue,23.75,RF/2611,qwen/qwen3.8-27b,3,Relaxflora,True,True,True,True,True,,groq,1862,253,10/2028

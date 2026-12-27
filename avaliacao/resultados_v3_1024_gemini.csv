@@ -1,0 +1,4 @@
+acertou,id,tipo,erro
+False,r01,normal,RuntimeError
+False,r02,dois ativos,RuntimeError
+False,r03,vencido,RuntimeError
