@@ -33,6 +33,10 @@ rótulo vencido, ilegível ou incompleto vai para revisão humana. O sistema nã
 - `avaliacao/casos.json` e `avaliacao/avaliar.py`: 12 casos com gabarito e o script que mede.
 - `REGISTRO_IA.md`: registro do uso de assistentes de IA.
 
+## Arquitetura
+
+![Diagrama da arquitetura](docs/arquitetura.png)
+
 ## Prints de tela
 
 Rótulo que segue (r01):
@@ -50,6 +54,8 @@ Erro ao conferir sem arquivo:
 ---
 
 ## Base do projeto (modelo da disciplina)
+
+Fonte: o código de base (cliente, contexto, mídia, práticas e apps das aulas) vem do projeto-multimodal da disciplina, do Prof. Maurício Rodrigues da Silva. Os arquivos de rótulos (`src/rotulos.py`, `app/extrator_rotulos.py`, `avaliacao/` e `prompts/extracao_rotulo_*`) foram feitos para este trabalho.
 
 Modelo de projeto da disciplina (PUC Minas). Ele começa no Encontro 2 e cresce a cada encontro até virar o seu Trabalho Orientado.
 
